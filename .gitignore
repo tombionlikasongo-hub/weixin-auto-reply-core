@@ -1,0 +1,23 @@
+# Local replay inputs, results and exports
+*.json
+!package.json
+!examples/trace.json
+*.jsonl
+*.ndjson
+*.csv
+*.sqlite*
+*.db
+*.log
+/local/
+/private/
+/sessions/
+/data/
+/traces/
+/output/
+
+# Local development
+.env
+.env.*
+node_modules/
+coverage/
+.DS_Store

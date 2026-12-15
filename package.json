@@ -1,0 +1,11 @@
+{
+  "name": "weixin-auto-reply-core",
+  "version": "0.1.0",
+  "description": "A local, deterministic replay engine for testing reply timing and human handoff.",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.js",
+  "bin": { "reply-replay": "./cli.js" },
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" }
+}

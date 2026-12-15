@@ -1,0 +1,11 @@
+{
+  "selected": ["blue", "green"],
+  "delaySeconds": 3,
+  "events": [
+    { "at": 10, "session": "blue",  "direction": "incoming", "id": "a", "text": "你好" },
+    { "at": 10, "session": "green", "direction": "incoming", "id": "a", "text": "Hi!" },
+    { "at": 11, "session": "blue",  "direction": "incoming", "id": "b", "text": "什么时候开门？" },
+    { "at": 20, "session": "green", "direction": "incoming", "id": "c", "text": "Hello" },
+    { "at": 23, "session": "green", "direction": "outgoing", "id": "d" }
+  ]
+}
